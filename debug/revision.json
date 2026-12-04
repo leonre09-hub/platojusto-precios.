@@ -55,23 +55,46 @@
   }
  },
  "chorizo": {
-  "n": 0
+  "n": 102,
+  "tiendas": {
+   "walmart": "236 · CHORIZO, FUD, 1 KG. GRANEL. ESTILO CANTIMPALO",
+   "chedraui": "229 · CHORIZO, FUD, 1 KG. GRANEL. ESTILO CANTIMPALO",
+   "aurrera": "236 · CHORIZO, FUD, 1 KG. GRANEL. ESTILO CANTIMPALO",
+   "soriana": "247 · CHORIZO, FUD, 1 KG. GRANEL. ESTILO CANTIMPALO",
+   "lacomer": "261 · CHORIZO, PARMA. CAMPESTRE, 1 KG. GRANEL. RANCHERO"
+  }
  },
  "jamon": {
-  "n": 0
+  "n": 619,
+  "tiendas": {
+   "walmart": "178 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "chedraui": "167.76 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "aurrera": "176 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "mercado": "90 · JAMÓN, S/M, 1 KG. GRANEL. DE PAVO",
+   "soriana": "181.21 · JAMÓN, KIR, 1 KG. GRANEL. DE PAVO. VIRGINIA",
+   "lacomer": "198 · JAMÓN, KIR, PAQUETE 250 GR. VIRGINIA DE PAVO"
+  }
  },
  "salchicha": {
-  "n": 0
+  "n": 458,
+  "tiendas": {
+   "walmart": "92 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO",
+   "chedraui": "90.5 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO",
+   "aurrera": "90 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO",
+   "mercado": "40 · SALCHICHA, S/M, 1 KG. GRANEL. DE PAVO",
+   "soriana": "93.8 · SALCHICHA, FUD, PAQUETE 500 GR. CON PAVO. PARA HOT DOG.",
+   "lacomer": "94.13 · SALCHICHA, CAPISTRANO, PAQUETE 500 GR. CON PAVO"
+  }
  },
  "atun": {
-  "n": 124,
+  "n": 272,
   "tiendas": {
+   "walmart": "16 · ATÚN, GREAT VALUE, LATA 140 GR. EN HOJUELAS EN AGUA",
    "chedraui": "11 · ATÚN, ANCLA, LATA 120 GR. CON 20% DE PROTEÍNA DE SOYA EN AGUA",
-   "walmart": "17 · ATÚN, GREAT VALUE, LATA 140 GR. EN HOJUELAS EN AGUA",
-   "aurrera": "11 · ATÚN, FISHA TUNA, LATA 140 GR. EN AGUA",
-   "soriana": "15.08 · ATÚN, ANCLA, LATA 120 GR. CON 20% DE PROTEÍNA DE SOYA EN AGUA",
-   "mercado": "22 · ATÚN, DOLORES, LATA 140 GR. EN HOJUELAS EN AGUA",
-   "lacomer": "18.75 · ATÚN, HERDEZ, LATA 130 GR. EN HOJUELAS EN AGUA"
+   "soriana": "13.98 · ATÚN, EL DORADO, LATA 130 GR. CON 30% DE SOYA EN AGUA",
+   "aurrera": "9 · ATÚN, FISHA TUNA, LATA 140 GR. EN AGUA",
+   "mercado": "19.56 · ATÚN, TUNY, LATA 140 GR. (CLASICO). EN HOJUELAS EN AGUA",
+   "lacomer": "18.5 · ATÚN, MAZATÚN, LATA 130 GR. EN HOJUELAS EN AGUA"
   }
  },
  "tilapia": {
@@ -138,29 +161,43 @@
   }
  },
  "yogur": {
-  "n": 139,
+  "n": 278,
   "tiendas": {
-   "walmart": "61.11 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
-   "chedraui": "53.06 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
-   "aurrera": "52.22 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
+   "walmart": "58.03 · YOGHURT, YOPLAIT, BOTE 1 KG. SABOR NATURAL",
+   "chedraui": "54.44 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
+   "aurrera": "56.11 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
    "soriana": "57.78 · YOGHURT, LALA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
    "lacomer": "53.33 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR"
   }
  },
  "tortilla": {
-  "n": 0
+  "n": 141,
+  "tiendas": {
+   "walmart": "13.5 · TORTILLA DE MAÍZ, S/M, 1 KG. GRANEL",
+   "chedraui": "13 · TORTILLA DE MAÍZ, S/M, 1 KG. GRANEL. AMARILLA",
+   "soriana": "13.9 · TORTILLA DE MAÍZ, S/M, 1 KG. GRANEL",
+   "mercado": "22 · TORTILLA DE MAÍZ, S/M, 1 KG. GRANEL",
+   "lacomer": "14.5 · TORTILLA DE MAÍZ, S/M, 1 KG. GRANEL"
+  }
  },
  "harina": {
-  "n": 0
+  "n": 48,
+  "tiendas": {
+   "walmart": "62.75 · TORTILLA DE HARINA DE TRIGO, TORTILLINAS TÍA ROSA, BOLSA 15 PIEZAS. 382.5 GR.",
+   "chedraui": "58.82 · TORTILLA DE HARINA DE TRIGO, TORTILLINAS TÍA ROSA, BOLSA 15 PIEZAS. 382.5 GR.",
+   "aurrera": "60.13 · TORTILLA DE HARINA DE TRIGO, TORTILLINAS TÍA ROSA, BOLSA 15 PIEZAS. 382.5 GR.",
+   "soriana": "69.28 · TORTILLA DE HARINA DE TRIGO, TORTILLINAS TÍA ROSA, BOLSA 15 PIEZAS. 382.5 GR.",
+   "lacomer": "57.52 · TORTILLA DE HARINA DE TRIGO, TORTILLINAS TÍA ROSA, BOLSA 15 PIEZAS. 382.5 GR."
+  }
  },
  "bolillo": {
-  "n": 23,
+  "n": 48,
   "tiendas": {
    "walmart": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "aurrera": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "chedraui": "1.7 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "soriana": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "lacomer": "2.85 · PAN BLANCO BOLILLO, S/M, PIEZA"
+   "chedraui": "1.8 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "aurrera": "1.7 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "soriana": "2 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "lacomer": "2.5 · PAN BLANCO BOLILLO, S/M, PIEZA"
   }
  },
  "tostada": {
@@ -185,36 +222,27 @@
   }
  },
  "frijol": {
-  "n": 523,
+  "n": 284,
   "tiendas": {
    "walmart": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. NEGRO. QUERÉTARO",
-   "chedraui": "33.47 · FRIJOL, LA MERCED, BOLSA 900 GR. PINTO (NACIONAL)",
+   "chedraui": "38.89 · FRIJOL, VERDE VALLE, BOLSA 900 GR. PINTO",
    "soriana": "35.44 · FRIJOL, LA MERCED, BOLSA 900 GR. PINTO (NACIONAL)",
    "aurrera": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. PINTO",
-   "mercado": "24.5 · FRIJOL, S/M, 1 KG. GRANEL. PINTO",
+   "mercado": "24 · FRIJOL, S/M, 1 KG. GRANEL. PINTO",
    "lacomer": "43.22 · FRIJOL, VERDE VALLE, BOLSA 900 GR. PINTO"
   }
  },
  "lenteja": {
-  "n": 113,
-  "tiendas": {
-   "walmart": "34 · LENTEJA, LA MERCED, BOLSA 500 GR.",
-   "chedraui": "30.5 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "aurrera": "30 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "mercado": "18.25 · LENTEJA, S/M, 1 KG. GRANEL",
-   "soriana": "43.8 · LENTEJA, VERDE VALLE, BOLSA 500 GR.",
-   "lacomer": "38.05 · LENTEJA, SCHETTINO, BOLSA 500 GR."
-  }
+  "n": 0
  },
  "pasta": {
-  "n": 445,
+  "n": 194,
   "tiendas": {
-   "walmart": "40 · PASTA PARA SOPA, ITALPASTA, PAQUETE 200 GR. FIDEO CORTADO NO. 1",
    "chedraui": "30.56 · PASTA PARA SOPA, CHEDRAUI, PAQUETE 180 GR. SPAGHETTI",
-   "soriana": "22.5 · PASTA PARA SOPA, PRECÍSSIMO, PAQUETE 200 GR. CODO",
+   "walmart": "34.38 · PASTA PARA SOPA, ITALPASTA, PAQUETE 200 GR. FIDEO CORTADO NO. 1",
    "aurrera": "22.5 · PASTA PARA SOPA, AURRERA, PAQUETE 200 GR. FIDEO MEDIANO",
-   "mercado": "36.03 · PASTA PARA SOPA, LA MODERNA, PAQUETE 200 GR. SPAGHETTI",
-   "lacomer": "53.86 · PASTA PARA SOPA, LA MODERNA, PAQUETE 220 GR. SPAGHETTI"
+   "soriana": "22.5 · PASTA PARA SOPA, PRECÍSSIMO, PAQUETE 200 GR. CODO",
+   "lacomer": "41.68 · PASTA PARA SOPA, LA MODERNA, PAQUETE 220 GR. SPAGHETTI"
   }
  },
  "avena": {
@@ -240,16 +268,25 @@
   "n": 0
  },
  "aceite": {
-  "n": 0
+  "n": 338,
+  "tiendas": {
+   "walmart": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "chedraui": "37.65 · ACEITE, AVE, BOTELLA 850 ML. VEGETAL",
+   "soriana": "39.81 · ACEITE, GRAN TRADICIÓN, BOTELLA 800 ML. VEGETAL",
+   "aurrera": "43.26 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "mercado": "42.28 · ACEITE, CANOIL, BOTELLA 946 ML. CANOLA",
+   "lacomer": "37.91 · ACEITE, KE PRECIO, BOTELLA 850 ML. VEGETAL"
+  }
  },
  "chipotle": {
-  "n": 42,
+  "n": 88,
   "tiendas": {
    "walmart": "29 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "chedraui": "35 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
    "aurrera": "28 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "chedraui": "35.5 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "mercado": "28.5 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
    "soriana": "31 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "lacomer": "34.65 · CHILES, LA COSTEÑA, LATA 220 GR. CHIPOTLES EN ADOBO"
+   "lacomer": "30.83 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS"
   }
  },
  "guajillo": {
@@ -335,34 +372,58 @@
   }
  },
  "aguacate": {
-  "n": 30,
+  "n": 57,
   "tiendas": {
    "walmart": "42 · AGUACATE, S/M, 1 KG. HASS",
-   "chedraui": "43.4 · AGUACATE, S/M, 1 KG. HASS",
+   "chedraui": "39.9 · AGUACATE, S/M, 1 KG. HASS",
    "aurrera": "40 · AGUACATE, S/M, 1 KG. HASS",
-   "mercado": "40 · AGUACATE, S/M, 1 KG. HASS",
+   "mercado": "50 · AGUACATE, S/M, 1 KG. HASS",
    "soriana": "41.9 · AGUACATE, S/M, 1 KG. HASS",
    "lacomer": "69.9 · AGUACATE, S/M, 1 KG. HASS"
   }
  },
  "limon": {
-  "n": 0
+  "n": 86,
+  "tiendas": {
+   "walmart": "36 · LIMÓN, S/M, 1 KG. AGRIO CON SEMILLA O LIMON COLIMA",
+   "soriana": "27.9 · LIMÓN, S/M, 1 KG. AGRIO SIN SEMILLA O LIMON PERSA",
+   "aurrera": "32.75 · LIMÓN, S/M, 1 KG. AGRIO CON SEMILLA O COLIMA. UPC 4306. EN MALLA",
+   "mercado": "18.5 · LIMÓN, S/M, 1 KG. AGRIO CON SEMILLA O LIMON COLIMA",
+   "lacomer": "14.9 · LIMÓN, S/M, 1 KG. AGRIO SIN SEMILLA O LIMON PERSA",
+   "chedraui": "34 · LIMÓN, S/M, 1 KG. AGRIO CON SEMILLA O LIMON COLIMA"
+  }
  },
  "calabacita": {
-  "n": 0
+  "n": 48,
+  "tiendas": {
+   "walmart": "39 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)",
+   "chedraui": "24.5 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)",
+   "mercado": "35 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)",
+   "soriana": "33.65 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)",
+   "aurrera": "31.17 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)",
+   "lacomer": "32.3 · CALABAZA, S/M, 1 KG. ITALIANA/JAPONESA (LARGA)"
+  }
  },
  "zanahoria": {
-  "n": 0
+  "n": 66,
+  "tiendas": {
+   "walmart": "15 · ZANAHORIA, S/M, 1 KG. GRANDE",
+   "chedraui": "11 · ZANAHORIA, S/M, 1 KG. GRANDE",
+   "soriana": "13.5 · ZANAHORIA, S/M, 1 KG. MEDIANA",
+   "mercado": "7 · ZANAHORIA, S/M, 1 KG. MEDIANA",
+   "aurrera": "10.5 · ZANAHORIA, S/M, 1 KG. GRANDE",
+   "lacomer": "14.9 · ZANAHORIA, S/M, 1 KG. MEDIANA"
+  }
  },
  "nopal": {
-  "n": 17,
+  "n": 39,
   "tiendas": {
+   "walmart": "45 · NOPAL, S/M, 1 KG. SIN ESPINAS",
    "chedraui": "39.9 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "walmart": "43.73 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "soriana": "43.4 · NOPAL, S/M, 1 KG. SIN ESPINAS",
    "aurrera": "44 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "mercado": "30 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "lacomer": "34.9 · NOPAL, S/M, 1 KG. SIN ESPINAS"
+   "soriana": "41.9 · NOPAL, S/M, 1 KG. SIN ESPINAS",
+   "lacomer": "36.4 · NOPAL, S/M, 1 KG. SIN ESPINAS",
+   "mercado": "30 · NOPAL, S/M, 1 KG. SIN ESPINAS"
   }
  },
  "platano": {
@@ -400,10 +461,26 @@
   }
  },
  "morron": {
-  "n": 0
+  "n": 46,
+  "tiendas": {
+   "walmart": "75 · PIMIENTO, S/M, 1 KG. MORRON VERDE",
+   "chedraui": "89.5 · PIMIENTO, S/M, 1 KG. MORRON VERDE",
+   "soriana": "88 · PIMIENTO, S/M, 1 KG. MORRON VERDE",
+   "aurrera": "80 · PIMIENTO, S/M, 1 KG. MORRON VERDE",
+   "lacomer": "110 · PIMIENTO, S/M, 1 KG. MORRON VERDE",
+   "mercado": "70 · PIMIENTO, S/M, 1 KG. MORRON VERDE"
+  }
  },
  "tomverde": {
-  "n": 0
+  "n": 28,
+  "tiendas": {
+   "walmart": "67 · TOMATE, S/M, 1 KG. TOMATE VERDE SIN CASCARA",
+   "chedraui": "69.45 · TOMATE, S/M, 1 KG. TOMATE VERDE SIN CASCARA",
+   "mercado": "38 · TOMATE, S/M, 1 KG. O TOMATE VERDE",
+   "soriana": "49.8 · TOMATE, S/M, 1 KG. TOMATE VERDE SIN CASCARA",
+   "aurrera": "65 · TOMATE, S/M, 1 KG. O TOMATE VERDE",
+   "lacomer": "69.9 · TOMATE, S/M, 1 KG. TOMATE VERDE SIN CASCARA"
+  }
  },
  "granola": {
   "n": 0
@@ -475,7 +552,15 @@
   }
  },
  "papel": {
-  "n": 0
+  "n": 255,
+  "tiendas": {
+   "walmart": "12.13 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES",
+   "chedraui": "9 · PAPEL HIGIÉNICO, IRIS. BIENESTAR, PAQUETE 4 ROLLOS. 185 HOJAS DOBLES",
+   "soriana": "16.75 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
+   "aurrera": "8 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES",
+   "mercado": "14.09 · PAPEL HIGIÉNICO, SUAVEL. CON AROMA, PAQUETE 4 ROLLOS. 200 HOJAS DOBLES",
+   "lacomer": "34.25 · PAPEL HIGIÉNICO, KLEENEX. COTTONELLE. SOFT, PAQUETE 24 ROLLOS. 200 HOJAS DOBLES"
+  }
  },
  "servilleta": {
   "n": 149,
@@ -519,7 +604,14 @@
   }
  },
  "cepillo": {
-  "n": 0
+  "n": 62,
+  "tiendas": {
+   "walmart": "15 · CEPILLO DENTAL, PRO, BLISTER 3 PIEZAS. DOBLE ACCIÓN. MEDIANO",
+   "chedraui": "15.25 · CEPILLO DENTAL, PRO, BLISTER 3 PIEZAS. DOBLE ACCIÓN. MEDIANO",
+   "aurrera": "15 · CEPILLO DENTAL, PRO, BLISTER 3 PIEZAS. DOBLE ACCIÓN. MEDIANO",
+   "soriana": "14.97 · CEPILLO DENTAL, PRO, BLISTER 3 PIEZAS. DOBLE ACCIÓN. MEDIANO",
+   "lacomer": "15 · CEPILLO DENTAL, PRO, BLISTER 3 PIEZAS. DOBLE ACCIÓN. MEDIANO"
+  }
  },
  "toallas": {
   "n": 494,
@@ -556,7 +648,15 @@
   "n": 0
  },
  "azucar": {
-  "n": 0
+  "n": 160,
+  "tiendas": {
+   "walmart": "52 · AZÚCAR, AURRERA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR",
+   "chedraui": "46.67 · AZÚCAR, CHEDRAUI, BOLSA PLÁSTICO 1.8 KG. ESTÁNDAR",
+   "aurrera": "51 · AZÚCAR, AURRERA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR",
+   "mercado": "44 · AZÚCAR, S/M, 1 KG. GRANEL. ESTANDAR MORENA",
+   "soriana": "42.9 · AZÚCAR, PRECISSIMO, BOLSA PLÁSTICO 2 KG. ESTÁNDAR O MORENA",
+   "lacomer": "71 · AZÚCAR, S/M, BOLSA PLASTICO 2 KG. ESTANDAR MORENA"
+  }
  },
  "sal": {
   "n": 82,
