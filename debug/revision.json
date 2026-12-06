@@ -192,13 +192,13 @@
   }
  },
  "bolillo": {
-  "n": 21,
+  "n": 50,
   "tiendas": {
-   "soriana": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "soriana": "2 · PAN BLANCO BOLILLO, S/M, PIEZA",
    "walmart": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "chedraui": "1.7 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "aurrera": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "lacomer": "2.85 · PAN BLANCO BOLILLO, S/M, PIEZA"
+   "aurrera": "1.7 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "lacomer": "2.5 · PAN BLANCO BOLILLO, S/M, PIEZA",
+   "chedraui": "1.8 · PAN BLANCO BOLILLO, S/M, PIEZA"
   }
  },
  "tostada": {
@@ -223,36 +223,27 @@
   }
  },
  "frijol": {
-  "n": 536,
+  "n": 314,
   "tiendas": {
    "soriana": "35.44 · FRIJOL, LA MERCED, BOLSA 900 GR. PINTO (NACIONAL)",
    "walmart": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. NEGRO. QUERÉTARO",
    "aurrera": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. PINTO",
    "lacomer": "43.22 · FRIJOL, VERDE VALLE, BOLSA 900 GR. PINTO",
-   "chedraui": "33.33 · FRIJOL, LA MERCED, BOLSA 900 GR. PINTO (NACIONAL)",
+   "chedraui": "38.89 · FRIJOL, BUENO, BOLSA 900 GR. BAYO",
    "mercado": "24 · FRIJOL, S/M, 1 KG. GRANEL. PINTO"
   }
  },
  "lenteja": {
-  "n": 109,
-  "tiendas": {
-   "soriana": "43.8 · LENTEJA, VERDE VALLE, BOLSA 500 GR.",
-   "walmart": "33 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "lacomer": "41.3 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "chedraui": "30.25 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "aurrera": "30 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
-   "mercado": "18.25 · LENTEJA, S/M, 1 KG. GRANEL"
-  }
+  "n": 0
  },
  "pasta": {
-  "n": 475,
+  "n": 198,
   "tiendas": {
-   "soriana": "22.5 · PASTA PARA SOPA, PRECÍSSIMO, PAQUETE 200 GR. PLUMA",
-   "walmart": "40 · PASTA PARA SOPA, ITALPASTA, PAQUETE 200 GR. FIDEO CORTADO NO. 1",
-   "lacomer": "53.97 · PASTA PARA SOPA, BARILLA, PAQUETE 200 GR. SPAGHETTI NO. 5",
+   "soriana": "22.5 · PASTA PARA SOPA, PRECÍSSIMO, PAQUETE 200 GR. MUNICIÓN",
+   "walmart": "30 · PASTA PARA SOPA, AURRERA, PAQUETE 200 GR. FIDEO MEDIANO",
+   "chedraui": "34.28 · PASTA PARA SOPA, CHEDRAUI, PAQUETE 180 GR. SPAGHETTI",
    "aurrera": "22.5 · PASTA PARA SOPA, AURRERA, PAQUETE 200 GR. FIDEO MEDIANO",
-   "chedraui": "30.56 · PASTA PARA SOPA, CHEDRAUI, PAQUETE 180 GR. SPAGHETTI",
-   "mercado": "35.54 · PASTA PARA SOPA, LA MODERNA, PAQUETE 200 GR. SPAGHETTI"
+   "lacomer": "41.68 · PASTA PARA SOPA, LA MODERNA, PAQUETE 220 GR. SPAGHETTI"
   }
  },
  "avena": {
@@ -446,7 +437,15 @@
   }
  },
  "manzana": {
-  "n": 0
+  "n": 202,
+  "tiendas": {
+   "soriana": "39.5 · MANZANA, S/M, 1 KG. GRANEL. GOLDEN DELICIOUS",
+   "walmart": "50 · MANZANA, S/M, 1 KG. RED DELICIOUS/MANZANA ROJA/ MANZANA ROJA MEDIANA/ MANZANA ROJA AMERICANA/",
+   "aurrera": "47 · MANZANA, MARKETSIDE, 1 KG. RED DELICIOUS",
+   "lacomer": "59.9 · MANZANA, S/M, 1 KG. GOLDEN",
+   "chedraui": "49.98 · MANZANA, S/M, 1 KG. GOLDEN",
+   "mercado": "32.5 · MANZANA, S/M, 1 KG. RED DELICIOUS/MANZANA ROJA/ MANZANA ROJA MEDIANA/ MANZANA ROJA AMERICANA/"
+  }
  },
  "pina": {
   "n": 0
@@ -554,14 +553,14 @@
   }
  },
  "papel": {
-  "n": 282,
+  "n": 151,
   "tiendas": {
-   "soriana": "17.38 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
+   "soriana": "16.13 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
    "walmart": "16.25 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
-   "lacomer": "34.04 · PAPEL HIGIÉNICO, KLEENEX. COTTONELLE. SOFT, PAQUETE 24 ROLLOS. 200 HOJAS DOBLES",
-   "aurrera": "8 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES",
-   "chedraui": "9 · PAPEL HIGIÉNICO, IRIS. BIENESTAR, PAQUETE 4 ROLLOS. 185 HOJAS DOBLES",
-   "mercado": "14.09 · PAPEL HIGIÉNICO, SUAVEL. CON AROMA, PAQUETE 4 ROLLOS. 200 HOJAS DOBLES"
+   "lacomer": "35.17 · PAPEL HIGIÉNICO, ELITE. XL. SOFTMAX, PAQUETE 12 ROLLOS. 320 HOJAS DOBLES",
+   "aurrera": "8.75 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES",
+   "chedraui": "13.92 · PAPEL HIGIÉNICO, IRIS. BIENESTAR, PAQUETE 4 ROLLOS. 185 HOJAS DOBLES",
+   "mercado": "13.25 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES"
   }
  },
  "servilleta": {
