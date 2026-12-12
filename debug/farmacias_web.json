@@ -1,9 +1,4 @@
 {
- "similares": {
-  "busquedas_ok": 83,
-  "errores": 0,
-  "productos": 493
- },
  "sanpablo": {
   "busquedas_ok": 83,
   "errores": 0,
@@ -13,5 +8,10 @@
   "busquedas_ok": 83,
   "errores": 0,
   "productos": 2452
+ },
+ "similares": {
+  "busquedas_ok": 83,
+  "errores": 0,
+  "productos": 493
  }
 }
