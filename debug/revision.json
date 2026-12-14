@@ -65,26 +65,10 @@
   }
  },
  "jamon": {
-  "n": 572,
-  "tiendas": {
-   "lacomer": "184 · JAMÓN, CAPISTRANO, 1 KG. GRANEL. JAMÓN DE PAVO Y CERDO. AMERICANO. ESPECIAL",
-   "aurrera": "176 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
-   "soriana": "179.9 · JAMÓN, KIR, 1 KG. GRANEL. DE PAVO. VIRGINIA",
-   "walmart": "178 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
-   "chedraui": "171 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
-   "mercado": "95 · JAMÓN, S/M, 1 KG. GRANEL. DE PAVO"
-  }
+  "n": 0
  },
  "salchicha": {
-  "n": 462,
-  "tiendas": {
-   "lacomer": "86.75 · SALCHICHA, BAFAR, PAQUETE 500 GR. CON PAVO. FRANKFORT",
-   "mercado": "40 · SALCHICHA, S/M, 1 KG. GRANEL. DE PAVO",
-   "aurrera": "90 · SALCHICHA, FUD, PAQUETE 500 GR. CON PAVO. PARA HOT DOG.",
-   "soriana": "89.8 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO",
-   "walmart": "92 · SALCHICHA, FUD, PAQUETE 500 GR. CON PAVO. PARA HOT DOG.",
-   "chedraui": "87.75 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO"
-  }
+  "n": 0
  },
  "atun": {
   "n": 310,
@@ -222,10 +206,26 @@
   }
  },
  "frijol": {
-  "n": 0
+  "n": 547,
+  "tiendas": {
+   "lacomer": "43.33 · FRIJOL, BUENO, BOLSA 900 GR. BAYO",
+   "mercado": "23.75 · FRIJOL, S/M, 1 KG. GRANEL. FLOR DE MAYO",
+   "aurrera": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. NEGRO. QUERÉTARO",
+   "soriana": "32.28 · FRIJOL, SCHETTINO, BOLSA 900 GR. NEGRO. QUERÉTARO",
+   "walmart": "29.77 · FRIJOL, LA MERCED, BOLSA 907 GR. NEGRO. QUERÉTARO",
+   "chedraui": "33.33 · FRIJOL, LA MERCED, BOLSA 900 GR. PINTO (NACIONAL)"
+  }
  },
  "lenteja": {
-  "n": 0
+  "n": 111,
+  "tiendas": {
+   "lacomer": "46 · LENTEJA, SAN LAZARO, BOLSA 500 GR.",
+   "mercado": "18 · LENTEJA, S/M, 1 KG. GRANEL",
+   "aurrera": "30 · LENTEJA, SCHETTINO, BOLSA 500 GR.",
+   "walmart": "34 · LENTEJA, LA MERCED, BOLSA 500 GR.",
+   "soriana": "48.3 · LENTEJA, VERDE VALLE, BOLSA 500 GR.",
+   "chedraui": "33.62 · LENTEJA, LA MERCED, BOLSA 454 GR."
+  }
  },
  "pasta": {
   "n": 448,
@@ -262,26 +262,10 @@
   "n": 0
  },
  "aceite": {
-  "n": 365,
-  "tiendas": {
-   "lacomer": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
-   "mercado": "42.42 · ACEITE, CANOIL, BOTELLA 946 ML. CANOLA",
-   "aurrera": "42 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
-   "soriana": "41.9 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
-   "walmart": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
-   "chedraui": "37.65 · ACEITE, AVE, BOTELLA 850 ML. VEGETAL"
-  }
+  "n": 0
  },
  "chipotle": {
-  "n": 97,
-  "tiendas": {
-   "lacomer": "35.5 · CHILES, LA COSTEÑA, LATA 220 GR. CHIPOTLES EN ADOBO",
-   "mercado": "27.7 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "aurrera": "28 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "walmart": "29 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "soriana": "31 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
-   "chedraui": "35.38 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS"
-  }
+  "n": 0
  },
  "guajillo": {
   "n": 18,
@@ -488,21 +472,28 @@
   }
  },
  "detergente": {
-  "n": 0
+  "n": 251,
+  "tiendas": {
+   "lacomer": "35.29 · DETERGENTE P/ROPA, VIVA, BOLSA 850 GR. POLVO",
+   "mercado": "42.2 · DETERGENTE P/ROPA, BLANCA NIEVES, BOLSA 500 GR. POLVO",
+   "aurrera": "34 · DETERGENTE P/ROPA, MAESTRO LIMPIO, BOLSA 1 KG. POLVO. MULTIUSOS",
+   "soriana": "38.81 · DETERGENTE P/ROPA, PERSIL, BOLSA 900 GR. POLVO. UNIVERSAL",
+   "walmart": "37 · DETERGENTE P/ROPA, MAESTRO LIMPIO, BOLSA 1 KG. POLVO. MULTIUSOS",
+   "chedraui": "31.76 · DETERGENTE P/ROPA, VIVA, BOLSA 850 GR. POLVO"
+  }
  },
  "suavizante": {
-  "n": 0
+  "n": 41,
+  "tiendas": {
+   "walmart": "34 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL",
+   "chedraui": "29.61 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 700 ML. ACONDICIONADOR DE TELAS. LIBRE ENJUAGUE. AROMA FLORAL",
+   "soriana": "30.06 · SUAVIZANTE P/ROPA, ENSUEÑO, BOTELLA 850 ML. MAX X2. ENJUAGUE. FRESCURA PRIMAVERAL",
+   "aurrera": "29.14 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 700 ML. ACONDICIONADOR DE TELAS. LIBRE ENJUAGUE. AROMA FLORAL",
+   "lacomer": "33.7 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL"
+  }
  },
  "cloro": {
-  "n": 95,
-  "tiendas": {
-   "lacomer": "19.45 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
-   "mercado": "15.71 · BLANQUEADOR, CLOROX, BOTELLA 500 ML. ORIGINAL",
-   "soriana": "18.84 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
-   "walmart": "18.95 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
-   "chedraui": "19.76 · BLANQUEADOR, CLOROX, BOTELLA 930 ML. ORIGINAL",
-   "aurrera": "17.89 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR"
-  }
+  "n": 0
  },
  "tocador": {
   "n": 377,
@@ -519,7 +510,13 @@
   "n": 0
  },
  "trastes": {
-  "n": 0
+  "n": 60,
+  "tiendas": {
+   "lacomer": "38.5 · DETERGENTE P/TRASTES, AXION, BOTELLA 750 ML. LIQUIDO. LIMON",
+   "aurrera": "35 · DETERGENTE P/TRASTES, AXION, BOTELLA 750 ML. LIQUIDO. LIMON",
+   "soriana": "45 · DETERGENTE P/TRASTES, SALVO, BOTELLA 750 ML. (VERDE)",
+   "chedraui": "43.33 · DETERGENTE P/TRASTES, SALVO, BOTELLA 900 ML. LIQUIDO (VERDE)"
+  }
  },
  "papel": {
   "n": 320,
@@ -595,15 +592,7 @@
   }
  },
  "limpiador": {
-  "n": 115,
-  "tiendas": {
-   "lacomer": "23.74 · LIMPIADOR LÍQUIDO P/PISO, POETT, BOTELLA 900 ML. MULTIUSOS. FLORES DE PRIMAVERA",
-   "mercado": "29.9 · LIMPIADOR LÍQUIDO P/PISO, FABULOSO, BOTELLA 1 LT. MULTIUSOS .FRESCA LAVANDA",
-   "aurrera": "49 · LIMPIADOR LÍQUIDO P/PISO, AJAX AMONIA, BOTELLA 1 LT. MULTIUSOS",
-   "soriana": "20.11 · LIMPIADOR LÍQUIDO P/PISO, POETT, BOTELLA 900 ML. MULTIUSOS. FLORES DE PRIMAVERA",
-   "chedraui": "21 · LIMPIADOR LÍQUIDO P/PISO, FLASH, BOTELLA 1 LT. MULTIUSOS. LAVANDA",
-   "walmart": "27 · LIMPIADOR LÍQUIDO P/PISO, PINOL. EL ORIGINAL, BOTELLA 1 LT. MULTIUSOS PINO"
-  }
+  "n": 0
  },
  "esponja": {
   "n": 36,
@@ -619,7 +608,15 @@
   "n": 0
  },
  "azucar": {
-  "n": 0
+  "n": 155,
+  "tiendas": {
+   "lacomer": "71.03 · AZÚCAR, GOLDEN HILLS, BOLSA PLÁSTICO 2 KG. ESTÁNDAR O MORENA",
+   "mercado": "45.25 · AZÚCAR, S/M, 1 KG. GRANEL. ESTANDAR MORENA",
+   "aurrera": "53.25 · AZÚCAR, ZULKA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR O MORENA",
+   "walmart": "52 · AZÚCAR, AURRERA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR",
+   "soriana": "45.5 · AZÚCAR, ZULKA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR O MORENA",
+   "chedraui": "53.25 · AZÚCAR, ZULKA, BOLSA PLÁSTICO 2 KG. ESTÁNDAR O MORENA"
+  }
  },
  "sal": {
   "n": 90,
