@@ -65,10 +65,26 @@
   }
  },
  "jamon": {
-  "n": 0
+  "n": 572,
+  "tiendas": {
+   "lacomer": "184 · JAMÓN, CAPISTRANO, 1 KG. GRANEL. JAMÓN DE PAVO Y CERDO. AMERICANO. ESPECIAL",
+   "aurrera": "176 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "soriana": "179.9 · JAMÓN, KIR, 1 KG. GRANEL. DE PAVO. VIRGINIA",
+   "walmart": "178 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "chedraui": "171 · JAMÓN, IBERO. BARCELONA, 1 KG. GRANEL. DE CERDO Y PAVO",
+   "mercado": "95 · JAMÓN, S/M, 1 KG. GRANEL. DE PAVO"
+  }
  },
  "salchicha": {
-  "n": 0
+  "n": 462,
+  "tiendas": {
+   "lacomer": "86.75 · SALCHICHA, BAFAR, PAQUETE 500 GR. CON PAVO. FRANKFORT",
+   "mercado": "40 · SALCHICHA, S/M, 1 KG. GRANEL. DE PAVO",
+   "aurrera": "90 · SALCHICHA, FUD, PAQUETE 500 GR. CON PAVO. PARA HOT DOG.",
+   "soriana": "89.8 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO",
+   "walmart": "92 · SALCHICHA, FUD, PAQUETE 500 GR. CON PAVO. PARA HOT DOG.",
+   "chedraui": "87.75 · SALCHICHA, FUD, PAQUETE 500 GR. SALCHICHA. DE PAVO"
+  }
  },
  "atun": {
   "n": 310,
@@ -175,35 +191,13 @@
   }
  },
  "bolillo": {
-  "n": 52,
-  "tiendas": {
-   "lacomer": "3 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "aurrera": "1.84 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "soriana": "1.98 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "walmart": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA",
-   "chedraui": "1.9 · PAN BLANCO BOLILLO, S/M, PIEZA"
-  }
+  "n": 0
  },
  "tostada": {
-  "n": 51,
-  "tiendas": {
-   "lacomer": "2.44 · TOSTADAS DE MAÍZ, SANISSIMO. 100%, CAJA 216 GR. HORNEADAS SIN GRASA. MAÍZ BLANCO",
-   "aurrera": "1.72 · TOSTADAS DE MAÍZ, CHARRAS. ORIGINAL, PAQUETE 300 GR.",
-   "soriana": "2.14 · TOSTADAS DE MAÍZ, SANISSIMO. 100%, CAJA 216 GR. HORNEADAS SIN GRASA. MAÍZ BLANCO",
-   "walmart": "1.76 · TOSTADAS DE MAÍZ, CHARRAS. ORIGINAL, PAQUETE 300 GR.",
-   "chedraui": "2.44 · TOSTADAS DE MAÍZ, SANISSIMO. 100%, CAJA 216 GR. HORNEADAS SIN GRASA. MAÍZ BLANCO"
-  }
+  "n": 0
  },
  "arroz": {
-  "n": 169,
-  "tiendas": {
-   "lacomer": "18.78 · ARROZ, KE PRECIO, BOLSA 900 GR. SUPER EXTRA",
-   "mercado": "17.14 · ARROZ, VILLA CAMPO, BOLSA 1 KG. SUPER EXTRA",
-   "aurrera": "16.11 · ARROZ, AURRERA, BOLSA 900 GR. EXTRA",
-   "soriana": "24.33 · ARROZ, SCHETTINO, BOLSA 900 GR. SUPER EXTRA",
-   "walmart": "16.67 · ARROZ, AURRERA, BOLSA 900 GR. SUPER EXTRA",
-   "chedraui": "22.22 · ARROZ, SCHETTINO, BOLSA 900 GR. SUPER EXTRA"
-  }
+  "n": 0
  },
  "frijol": {
   "n": 547,
@@ -262,10 +256,26 @@
   "n": 0
  },
  "aceite": {
-  "n": 0
+  "n": 365,
+  "tiendas": {
+   "lacomer": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "mercado": "42.42 · ACEITE, CANOIL, BOTELLA 946 ML. CANOLA",
+   "aurrera": "42 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "soriana": "41.9 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "walmart": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "chedraui": "37.65 · ACEITE, AVE, BOTELLA 850 ML. VEGETAL"
+  }
  },
  "chipotle": {
-  "n": 0
+  "n": 97,
+  "tiendas": {
+   "lacomer": "35.5 · CHILES, LA COSTEÑA, LATA 220 GR. CHIPOTLES EN ADOBO",
+   "mercado": "27.7 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "aurrera": "28 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "walmart": "29 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "soriana": "31 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "chedraui": "35.38 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS"
+  }
  },
  "guajillo": {
   "n": 18,
@@ -483,17 +493,25 @@
   }
  },
  "suavizante": {
-  "n": 41,
+  "n": 95,
   "tiendas": {
-   "walmart": "34 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL",
-   "chedraui": "29.61 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 700 ML. ACONDICIONADOR DE TELAS. LIBRE ENJUAGUE. AROMA FLORAL",
-   "soriana": "30.06 · SUAVIZANTE P/ROPA, ENSUEÑO, BOTELLA 850 ML. MAX X2. ENJUAGUE. FRESCURA PRIMAVERAL",
+   "lacomer": "33.7 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL",
    "aurrera": "29.14 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 700 ML. ACONDICIONADOR DE TELAS. LIBRE ENJUAGUE. AROMA FLORAL",
-   "lacomer": "33.7 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL"
+   "soriana": "30.24 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 700 ML. ACONDICIONADOR DE TELAS. LIBRE ENJUAGUE. AROMA FLORAL",
+   "walmart": "34 · SUAVIZANTE P/ROPA, DOWNY, BOTELLA 1.4 LT. AROMA FLORAL",
+   "chedraui": "30.07 · SUAVIZANTE P/ROPA, ENSUEÑO, BOTELLA 850 ML. MAX X2. ENJUAGUE. FRESCURA PRIMAVERAL"
   }
  },
  "cloro": {
-  "n": 0
+  "n": 95,
+  "tiendas": {
+   "lacomer": "19.45 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
+   "mercado": "15.71 · BLANQUEADOR, CLOROX, BOTELLA 500 ML. ORIGINAL",
+   "soriana": "18.84 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
+   "walmart": "18.95 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR",
+   "chedraui": "19.76 · BLANQUEADOR, CLOROX, BOTELLA 930 ML. ORIGINAL",
+   "aurrera": "17.89 · BLANQUEADOR, CLORALEX, BOTELLA 950 ML. EL RENDIDOR"
+  }
  },
  "tocador": {
   "n": 377,
@@ -552,14 +570,7 @@
   }
  },
  "dental": {
-  "n": 97,
-  "tiendas": {
-   "lacomer": "36.25 · CREMA DENTAL, COLGATE. MÁXIMA PROTECCIÓN ANTICARIES, TUBO 90 ML. SABOR ORIGINAL",
-   "aurrera": "26.67 · CREMA DENTAL, COLGATE. MÁXIMA PROTECCIÓN ANTICARIES, TUBO 90 ML. SABOR ORIGINAL",
-   "soriana": "30 · CREMA DENTAL, COLGATE. MAXIMA PROTECCION ANTICARIES, TUBO 125 ML. MAXIMA PROTECCION ANTICARIES. CON CALCIO",
-   "walmart": "29.63 · CREMA DENTAL, COLGATE. MÁXIMA PROTECCIÓN ANTICARIES, TUBO 135 ML. SABOR ORIGINAL",
-   "chedraui": "30.9 · CREMA DENTAL, COLGATE. TRIPLE ACCIÓN, TUBO 100 ML. MENTA ORIGINAL"
-  }
+  "n": 0
  },
  "desodorante": {
   "n": 722,
@@ -592,7 +603,15 @@
   }
  },
  "limpiador": {
-  "n": 0
+  "n": 115,
+  "tiendas": {
+   "lacomer": "23.74 · LIMPIADOR LÍQUIDO P/PISO, POETT, BOTELLA 900 ML. MULTIUSOS. FLORES DE PRIMAVERA",
+   "mercado": "29.9 · LIMPIADOR LÍQUIDO P/PISO, FABULOSO, BOTELLA 1 LT. MULTIUSOS .FRESCA LAVANDA",
+   "aurrera": "49 · LIMPIADOR LÍQUIDO P/PISO, AJAX AMONIA, BOTELLA 1 LT. MULTIUSOS",
+   "soriana": "20.11 · LIMPIADOR LÍQUIDO P/PISO, POETT, BOTELLA 900 ML. MULTIUSOS. FLORES DE PRIMAVERA",
+   "chedraui": "21 · LIMPIADOR LÍQUIDO P/PISO, FLASH, BOTELLA 1 LT. MULTIUSOS. LAVANDA",
+   "walmart": "27 · LIMPIADOR LÍQUIDO P/PISO, PINOL. EL ORIGINAL, BOTELLA 1 LT. MULTIUSOS PINO"
+  }
  },
  "esponja": {
   "n": 36,
