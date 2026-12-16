@@ -11,7 +11,15 @@
   }
  },
  "pierna": {
-  "n": 0
+  "n": 130,
+  "tiendas": {
+   "aurrera": "34 · PIERNA CON MUSLO, S/M, 1 KG. GRANEL. PIERNA CON MUSLO DE POLLO. CORTE AMERICANO",
+   "soriana": "33.9 · PIERNA CON MUSLO, S/M, 1 KG. GRANEL. PIERNA CON MUSLO. PIGMENTADA",
+   "walmart": "34 · PIERNA CON MUSLO, S/M, 1 KG. GRANEL. PIERNA CON MUSLO DE POLLO. CORTE AMERICANO",
+   "lacomer": "98 · PIERNA, S/M, 1 KG. GRANEL. PIERNA O PIERNA BATE",
+   "mercado": "53.5 · PIERNA, S/M, 1 KG. GRANEL. PIERNA O PIERNA BATE",
+   "chedraui": "30 · PIERNA CON MUSLO, S/M, 1 KG. GRANEL. PIERNA CON MUSLO DE POLLO. CORTE AMERICANO"
+  }
  },
  "molida": {
   "n": 127,
@@ -36,14 +44,14 @@
   }
  },
  "cerdo": {
-  "n": 164,
+  "n": 220,
   "tiendas": {
-   "walmart": "99 · CHULETA, S/M, 1 KG. GRANEL. CHULETA  O CHULETA NATURAL O FRESCA/CHULETA DE PUERCO ENTRECORTADA O LOMO DESHUESADO DE PUERCO  O CHULETA NATURAL LOMO DE PUERCO",
+   "walmart": "81.5 · PIERNA ENTERA/PERNIL, S/M, 1 KG. GRANEL. CARNE CERDO. PIERNA ENTERA SIN HUESO, O PERNIL SIN HUESO",
    "aurrera": "88 · CHULETA, S/M, 1 KG. GRANEL. CHULETA ARRIERA O CHULETA MIXTA",
    "lacomer": "56 · CHULETA, S/M, 1 KG. GRANEL. CHULETA  O CHULETA NATURAL O FRESCA/CHULETA DE PUERCO ENTRECORTADA O LOMO DESHUESADO DE PUERCO  O CHULETA NATURAL LOMO DE PUERCO",
-   "soriana": "128 · LOMO, S/M, 1 KG. GRANEL. LOMO, O CAÑA DE LOMO, O EN TROZO/LOMO DE CERDO SIN HUESO",
-   "mercado": "120 · CHULETA, S/M, 1 KG. GRANEL. CHULETA  O CHULETA NATURAL O FRESCA/CHULETA DE PUERCO ENTRECORTADA O LOMO DESHUESADO DE PUERCO  O CHULETA NATURAL LOMO DE PUERCO",
-   "chedraui": "77.38 · CHULETA, S/M, 1 KG. GRANEL. CHULETA RANCHERA"
+   "soriana": "109.9 · CHULETA, BACHOCO, 1 KG. GRANEL. CHULETA NATURAL",
+   "mercado": "115 · CHULETA, S/M, 1 KG. GRANEL. CHULETA  O CHULETA NATURAL O FRESCA/CHULETA DE PUERCO ENTRECORTADA O LOMO DESHUESADO DE PUERCO  O CHULETA NATURAL LOMO DE PUERCO",
+   "chedraui": "74.75 · CHULETA, S/M, 1 KG. GRANEL. CHULETA RANCHERA"
   }
  },
  "chorizo": {
@@ -98,10 +106,26 @@
   }
  },
  "huevo": {
-  "n": 0
+  "n": 572,
+  "tiendas": {
+   "lacomer": "2.48 · HUEVO, SAN JUAN, PAQUETE CON 30 BLANCO",
+   "walmart": "2.5 · HUEVO, EL CALVARIO, PAQUETE CON 18. BLANCO",
+   "soriana": "2.5 · HUEVO, SAN JUAN, PAQUETE CON 30 BLANCO",
+   "aurrera": "2.47 · HUEVO, SAN JUAN, PAQUETE CON 30 BLANCO",
+   "mercado": "2.41 · HUEVO, S/M, 1 KG. GRANEL. BLANCO",
+   "chedraui": "2.42 · HUEVO, EL CALVARIO, PAQUETE C/30. BLANCO"
+  }
  },
  "leche": {
-  "n": 0
+  "n": 349,
+  "tiendas": {
+   "walmart": "29 · LECHE PASTEURIZADA, ALPURA. CLASICA, ENTERA. ENVASE O CAJA 1 LT.",
+   "aurrera": "28 · LECHE PASTEURIZADA, ALPURA. CLASICA, ENTERA. ENVASE O CAJA 1 LT.",
+   "soriana": "23.5 · LECHE ULTRAPASTEURIZADA, VALLEY FOODS, ENVASE O CAJA 1 LT. ENTERA",
+   "lacomer": "29.25 · LECHE PASTEURIZADA, ALPURA. CLASICA, ENTERA. ENVASE O CAJA 1 LT.",
+   "chedraui": "27 · LECHE ULTRAPASTEURIZADA, SAN MARCOS, ENTERA. CAJA 1 LT.",
+   "mercado": "26.3 · LECHE ULTRAPASTEURIZADA, LALA. ENTERA, CAJA 1 LT."
+  }
  },
  "oaxaca": {
   "n": 394,
@@ -126,24 +150,16 @@
   }
  },
  "crema": {
-  "n": 465,
-  "tiendas": {
-   "walmart": "109.15 · CREMA, ALPURA, BOTE 426 ML.",
-   "aurrera": "86.33 · CREMA, LALA, BOTE 417 GR.",
-   "soriana": "88.97 · CREMA, ALPURA, BOTE 426 ML.",
-   "lacomer": "88.73 · CREMA, LALA, BOTE 417 GR.",
-   "mercado": "80 · CREMA, S/M, 1 KG. GRANEL",
-   "chedraui": "88.73 · CREMA, LALA, BOTE 417 GR."
-  }
+  "n": 0
  },
  "yogur": {
-  "n": 351,
+  "n": 209,
   "tiendas": {
-   "soriana": "55.44 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
-   "walmart": "58.61 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
-   "aurrera": "58.33 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
-   "lacomer": "57.78 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
-   "chedraui": "60.83 · YOGHURT, LALA, BOTE 900 GR. NATURAL. SIN AZÚCAR"
+   "soriana": "56.64 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
+   "walmart": "61.11 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
+   "aurrera": "58.06 · YOGHURT, DANONE, BOTE 900 GR. NATURAL. SIN AZÚCAR AÑADIDA",
+   "lacomer": "57.67 · YOGHURT, ALPURA, BOTE 900 GR. NATURAL. SIN AZÚCAR",
+   "chedraui": "59.33 · YOGHURT, LALA, BOTE 900 GR. NATURAL. SIN AZÚCAR"
   }
  },
  "tortilla": {
@@ -255,13 +271,35 @@
   "n": 0
  },
  "aceite": {
-  "n": 0
+  "n": 422,
+  "tiendas": {
+   "aurrera": "42.38 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "walmart": "43 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "soriana": "41.03 · ACEITE, 1-2-3, BOTELLA 1 LT. VEGETAL",
+   "lacomer": "37.91 · ACEITE, KE PRECIO, BOTELLA 850 ML. VEGETAL",
+   "mercado": "42.68 · ACEITE, CANOIL, BOTELLA 946 ML. CANOLA",
+   "chedraui": "37.65 · ACEITE, AVE, BOTELLA 850 ML. VEGETAL"
+  }
  },
  "chipotle": {
-  "n": 0
+  "n": 119,
+  "tiendas": {
+   "walmart": "29 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "soriana": "31 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "aurrera": "28 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "lacomer": "35 · CHILES, LA COSTEÑA, LATA 220 GR. CHIPOTLES EN ADOBO",
+   "mercado": "27.7 · CHILES, SAN MARCOS, LATA 215 GR. CHIPOTLES ADOBADOS",
+   "chedraui": "35 · CHILES, LA COSTEÑA, LATA 220 GR. CHIPOTLES EN ADOBO"
+  }
  },
  "guajillo": {
-  "n": 0
+  "n": 21,
+  "tiendas": {
+   "soriana": "513.33 · CHILE SECO, VERDE VALLE, BOLSA 75 GR. GUAJILLO",
+   "lacomer": "505.33 · CHILE SECO, VERDE VALLE, BOLSA 75 GR. GUAJILLO",
+   "mercado": "200 · CHILE SECO, S/M, 1 KG. GRANEL. GUAJILLO",
+   "chedraui": "513.33 · CHILE SECO, VERDE VALLE, BOLSA 75 GR. GUAJILLO"
+  }
  },
  "papa": {
   "n": 57,
@@ -380,26 +418,10 @@
   }
  },
  "nopal": {
-  "n": 43,
-  "tiendas": {
-   "walmart": "59 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "soriana": "44.9 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "lacomer": "39.05 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "aurrera": "46 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "mercado": "55 · NOPAL, S/M, 1 KG. SIN ESPINAS",
-   "chedraui": "52.45 · NOPAL, S/M, 1 KG. SIN ESPINAS"
-  }
+  "n": 0
  },
  "platano": {
-  "n": 26,
-  "tiendas": {
-   "walmart": "21 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN",
-   "lacomer": "19.9 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN",
-   "mercado": "20 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN",
-   "chedraui": "16 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN",
-   "soriana": "16.8 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN",
-   "aurrera": "20 · PLÁTANO, S/M, 1 KG. TABASCO/CHIAPAS/ROATÁN/PORTALIMÓN"
-  }
+  "n": 0
  },
  "manzana": {
   "n": 278,
@@ -416,7 +438,15 @@
   "n": 0
  },
  "champi": {
-  "n": 0
+  "n": 49,
+  "tiendas": {
+   "walmart": "114 · CHAMPIÑONES, S/M, 1 KG.",
+   "soriana": "119.9 · CHAMPIÑONES, S/M, 1 KG.",
+   "lacomer": "129 · CHAMPIÑONES, S/M, 1 KG.",
+   "mercado": "120 · CHAMPIÑONES, S/M, 1 KG.",
+   "chedraui": "125.45 · CHAMPIÑONES, S/M, 1 KG.",
+   "aurrera": "112 · CHAMPIÑONES, S/M, 1 KG."
+  }
  },
  "morron": {
   "n": 72,
@@ -510,10 +540,26 @@
   }
  },
  "papel": {
-  "n": 0
+  "n": 385,
+  "tiendas": {
+   "soriana": "16.13 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
+   "walmart": "16.25 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 32 ROLLOS. 200 HOJAS DOBLES",
+   "lacomer": "29.5 · PAPEL HIGIÉNICO, PÉTALO. RENDIMAX, PAQUETE 12 ROLLOS. 320 HOJAS DOBLES",
+   "aurrera": "9 · PAPEL HIGIÉNICO, LYS, PAQUETE 4 ROLLOS. 195  HOJAS DOBLES",
+   "chedraui": "14.81 · PAPEL HIGIÉNICO, SUAVEL, PAQUETE 16 ROLLOS. 200 HOJAS DOBLES",
+   "mercado": "14.93 · PAPEL HIGIÉNICO, SUAVEL. CON AROMA, PAQUETE 4 ROLLOS. 200 HOJAS DOBLES"
+  }
  },
  "servilleta": {
-  "n": 0
+  "n": 189,
+  "tiendas": {
+   "aurrera": "25.52 · SERVILLETAS DE PAPEL BLANCO, PÉTALO. PRÁCTICA, PAQUETE 200 HOJAS",
+   "soriana": "24.34 · SERVILLETAS DE PAPEL BLANCO, SUAVEL, PAQUETE 380 HOJAS",
+   "walmart": "27.78 · SERVILLETAS DE PAPEL BLANCO, FANCY, PAQUETE 360 HOJAS",
+   "lacomer": "24.51 · SERVILLETAS DE PAPEL BLANCO, SUAVEL, PAQUETE 380 HOJAS",
+   "mercado": "42.25 · SERVILLETAS DE PAPEL BLANCO, PÉTALO, PAQUETE 100 HOJAS",
+   "chedraui": "27.08 · SERVILLETAS DE PAPEL BLANCO, FANCY, PAQUETE 360 HOJAS"
+  }
  },
  "shampoo": {
   "n": 652,
@@ -577,7 +623,14 @@
   }
  },
  "esponja": {
-  "n": 0
+  "n": 45,
+  "tiendas": {
+   "walmart": "44 · FIBRA PARA COCINA, SCOTCH BRITE. 3M, PIEZA GRANDE. (80 MM. X 120 MM.) (VERDE)",
+   "soriana": "43.9 · FIBRA PARA COCINA, SCOTCH BRITE. 3M, PIEZA GRANDE. (80 MM. X 120 MM.) (VERDE)",
+   "aurrera": "43 · FIBRA PARA COCINA, SCOTCH BRITE. 3M, PIEZA GRANDE. (80 MM. X 120 MM.) (VERDE)",
+   "lacomer": "46 · FIBRA PARA COCINA, SCOTCH BRITE. 3M, PIEZA GRANDE. (80 MM. X 120 MM.) (VERDE)",
+   "chedraui": "43 · FIBRA PARA COCINA, SCOTCH BRITE. 3M, PIEZA GRANDE. (80 MM. X 120 MM.) (VERDE)"
+  }
  },
  "bolsas": {
   "n": 0
