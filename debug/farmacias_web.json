@@ -4,14 +4,14 @@
   "errores": 0,
   "productos": 2264
  },
- "ahorro": {
-  "busquedas_ok": 83,
-  "errores": 0,
-  "productos": 2458
- },
  "similares": {
   "busquedas_ok": 83,
   "errores": 0,
   "productos": 494
+ },
+ "ahorro": {
+  "busquedas_ok": 83,
+  "errores": 0,
+  "productos": 2459
  }
 }
